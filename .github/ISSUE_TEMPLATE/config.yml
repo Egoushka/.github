@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A security problem
+    url: https://github.com/Egoushka/.github/blob/main/SECURITY.md
+    about: Report it privately, not in a public issue.
+  - name: Everything I make
+    url: https://github.com/Egoushka
+    about: The products, with their status.

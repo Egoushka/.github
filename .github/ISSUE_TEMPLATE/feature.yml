@@ -1,0 +1,19 @@
+name: Idea or request
+description: Something you wanted it to do and it does not
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you were trying to do
+      description: The situation and the goal, before any solution.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What you do today instead
+  - type: textarea
+    id: idea
+    attributes:
+      label: An idea of how it could work (optional)
